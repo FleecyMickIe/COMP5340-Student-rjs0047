@@ -42,6 +42,7 @@ An empty planner also offers **Try Sample Planner** to load example courses and 
 
 Data is stored locally in a JSON file. No account or internet connection is required. Unsaved form changes are discarded when canceled; deleting the app removes its local data.
 
-## Credits
 
-Created as a student final project with OpenAI ChatGPT assistance for code and documentation. Uses Apple's SwiftUI, Foundation, and Combine frameworks. Initial Xcode project structure adapted from the supplied course-demo scaffold.
+
+
+
