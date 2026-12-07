@@ -29,7 +29,6 @@ Assignments become overdue the day after their due date. Completed work is exclu
 3. Select the **StudyPlanner** scheme and an **iPhone 17 Pro** simulator with a compatible iOS runtime.
 4. Press **Command-R** to build and run.
 
-For a physical iPhone, choose your development team under **Signing & Capabilities**.
 
 ## Using the App
 
@@ -41,6 +40,12 @@ For a physical iPhone, choose your development team under **Signing & Capabiliti
 An empty planner also offers **Try Sample Planner** to load example courses and assignments.
 
 Data is stored locally in a JSON file. No account or internet connection is required. Unsaved form changes are discarded when canceled; deleting the app removes its local data.
+
+## Credits
+
+- **Developer:** Ryan Smith — created for Mobile Application Development II final project.
+- **Development assistance:** OpenAI ChatGPT - assisted with app architecture, debugging, explanations, documentation, and video editing.
+
 
 
 
